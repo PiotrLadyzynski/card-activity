@@ -19,6 +19,7 @@ export const ASSET_USDC: IAsset = {
     decimals: 6,
 };
 
+
 export const ASSET_DAI: IAsset = {
     name: 'DAI',
     symbol: 'DAI',
